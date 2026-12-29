@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AURA | Architecture & Interior Studio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#home" class="logo">AURA.</a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <p class="subtitle">ARCHITECTURE & INTERIOR DESIGN</p>
+
+                <h1>Spaces designed<br>to inspire.</h1>
+
+                <p class="hero-description">
+                    Thoughtful design. Timeless aesthetics.
+                    Spaces that tell your story.
+                </p>
+
+                <a href="#projects" class="btn">
+                    Explore Our Projects
+                </a>
+
+            </div>
+
+        </section>
+
+<!-- About Section -->
+<section id="about" class="about">
+
+    <div class="about-content">
+
+        <p class="section-label">01 — ABOUT US</p>
+
+        <h2>Design with purpose.<br>Live with beauty.</h2>
+
+        <p>
+            At AURA, we believe that every space
+            has a story to tell. Our approach combines
+            timeless aesthetics, functionality and
+            thoughtful design.
+        </p>
+
+        <p>
+            We create spaces that reflect individuality,
+            embrace simplicity and enhance everyday living.
+        </p>
+
+        <a href="#services" class="text-link">
+            Discover our philosophy &rarr;
+        </a>
+
+    </div>
+
+    <div class="about-image">
+        <img src="images/about.jpg" alt="Elegant minimalist interior">
+    </div>
+
+</section>
+    
+<!-- Projects Section -->
+<section id="projects" class="projects">
+
+    <div class="projects-heading">
+        <p class="section-label">02 — OUR WORK</p>
+        <h2>Selected Projects</h2>
+        <p>A collection of spaces designed with intention.</p>
+    </div>
+
+    <div class="projects-grid">
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="images/project-1.jpg" alt="Minimalist living room">
+            </div>
+            <div class="project-info">
+                <h3>The Ivory Residence</h3>
+                <p>Residential Interior · Concept Project</p>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="images/project-2.jpg" alt="Contemporary bedroom">
+            </div>
+            <div class="project-info">
+                <h3>Quiet Retreat</h3>
+                <p>Interior Design · Concept Project</p>
+            </div>
+        </article>
+
+        <article class="project-card">
+            <div class="project-image">
+                <img src="images/project-3.jpg" alt="Modern architectural interior">
+            </div>
+            <div class="project-info">
+                <h3>Natural Balance</h3>
+                <p>Architecture · Concept Project</p>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+    
+<!-- Services Section -->
+<section id="services" class="services">
+
+    <div class="services-heading">
+        <p class="section-label">03 — WHAT WE DO</p>
+        <h2>Our Expertise</h2>
+        <p>From the first concept to the final detail.</p>
+    </div>
+
+    <div class="services-grid">
+
+        <article class="service-card">
+            <span class="service-number">01</span>
+            <h3>Interior Design</h3>
+            <p>
+                Thoughtfully designed interiors that balance
+                aesthetics, comfort and functionality.
+            </p>
+        </article>
+
+        <article class="service-card">
+            <span class="service-number">02</span>
+            <h3>Architecture</h3>
+            <p>
+                Contemporary architectural concepts inspired
+                by simplicity, context and timeless design.
+            </p>
+        </article>
+
+        <article class="service-card">
+            <span class="service-number">03</span>
+            <h3>3D Visualization</h3>
+            <p>
+                Immersive visual representations that bring
+                architectural ideas and interior spaces to life.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+    
+<!-- Contact Section -->
+<section id="contact" class="contact">
+
+    <div class="contact-content">
+
+        <p class="section-label">04 — GET IN TOUCH</p>
+
+        <h2>Let's create<br>something beautiful.</h2>
+
+        <p>
+            Have a project in mind? We would love to hear
+            your ideas and explore what we can create together.
+        </p>
+
+        <div class="contact-details">
+            <p>Athens, Greece</p>
+            <p>hello@aura.example</p>
+        </div>
+
+    </div>
+
+    <form class="contact-form" id="contact-form">
+
+        <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Your name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Your email" required>
+        </div>
+
+        <div class="form-group">
+            <label for="service">Interested In</label>
+
+            <select id="service" name="service" required>
+                <option value="">Select a service</option>
+                <option value="interior">Interior Design</option>
+                <option value="architecture">Architecture</option>
+                <option value="visualization">3D Visualization</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" rows="5"
+                      placeholder="Tell us about your project..."
+                      required></textarea>
+        </div>
+
+        <button type="submit" class="contact-btn">
+            Send Message
+        </button>
+
+        <p id="form-status" role="status"></p>
+  
+        </form>
+
+</section>
+    
+
+    </main>
+
+
+<!-- Footer -->
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+            <a href="#home" class="logo">AURA.</a>
+            <p>Architecture & Interior Studio</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 AURA Studio. Concept Website.</p>
+        <a href="#home">Back to top &uarr;</a>
+    </div>
+
+</footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
